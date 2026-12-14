@@ -211,10 +211,13 @@ export default function ConfigModal() {
                 onClose={handleCancel}
                 id='config'
                 title='Configuration'
-                contentStyle={{ width: 800, minHeight: 500 }}>
+                contentStyle={{ width: '100%', maxWidth: 800, minHeight: 500 }}>
                 <Tabs value={value}
                     onChange={handleTabChange}
                     aria-label="cfg-tags"
+                    variant="scrollable"
+                    scrollButtons="auto"
+                    allowScrollButtonsMobile
                 >
                     <Tab label={'General'} {...a11yProps(0)} />
                     <Tab label={'Display'} {...a11yProps(1)} />
@@ -265,4 +268,3 @@ export default function ConfigModal() {
         </>
     );
 }
-
